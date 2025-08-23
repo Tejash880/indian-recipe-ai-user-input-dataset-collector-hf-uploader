@@ -1,0 +1,131 @@
+# This file is an auto-generated lockfile for uv / pip-tools style dependency locking.
+# It ensures reproducible installs for Indic Recipe AI.
+
+[[package]]
+name = "streamlit"
+version = "1.36.0"
+requires = [
+    "altair",
+    "blinker",
+    "cachetools",
+    "click",
+    "pandas",
+    "protobuf",
+    "pyarrow",
+    "pympler",
+    "requests",
+    "tornado",
+    "watchdog"
+]
+
+[[package]]
+name = "huggingface-hub"
+version = "0.24.0"
+requires = [
+    "filelock",
+    "fsspec",
+    "requests",
+    "tqdm",
+    "pyyaml"
+]
+
+[[package]]
+name = "pandas"
+version = "2.2.2"
+requires = [
+    "numpy",
+    "python-dateutil",
+    "pytz",
+    "tzdata"
+]
+
+[[package]]
+name = "numpy"
+version = "1.26.4"
+
+[[package]]
+name = "python-dateutil"
+version = "2.9.0"
+
+[[package]]
+name = "pytz"
+version = "2024.1"
+
+[[package]]
+name = "tzdata"
+version = "2024.1"
+
+[[package]]
+name = "requests"
+version = "2.32.3"
+requires = [
+    "charset-normalizer",
+    "idna",
+    "urllib3",
+    "certifi"
+]
+
+[[package]]
+name = "tqdm"
+version = "4.66.4"
+
+[[package]]
+name = "pyyaml"
+version = "6.0.1"
+
+[[package]]
+name = "protobuf"
+version = "5.27.2"
+
+[[package]]
+name = "pyarrow"
+version = "17.0.0"
+
+[[package]]
+name = "pympler"
+version = "1.1"
+    
+[[package]]
+name = "click"
+version = "8.1.7"
+
+[[package]]
+name = "blinker"
+version = "1.8.2"
+
+[[package]]
+name = "cachetools"
+version = "5.3.3"
+
+[[package]]
+name = "tornado"
+version = "6.4.1"
+
+[[package]]
+name = "watchdog"
+version = "4.0.1"
+
+[[package]]
+name = "altair"
+version = "5.3.0"
+
+[[package]]
+name = "charset-normalizer"
+version = "3.3.2"
+
+[[package]]
+name = "idna"
+version = "3.7"
+
+[[package]]
+name = "urllib3"
+version = "2.2.2"
+
+[[package]]
+name = "certifi"
+version = "2024.7.4"
+
+[metadata]
+lock-version = "1.0"
+python-versions = ">=3.9"
+content-hash = "sha256:4c5b82a1e4fda5434a54f9a4e612e9a6fb7ff9eac2ce1b41f8cfa61b4a9f24d7"
